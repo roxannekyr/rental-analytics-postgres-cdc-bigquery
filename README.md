@@ -1,4 +1,4 @@
-# Pagila End-to-End Analytics Pipeline
+# Real-Time Rental Revenue Analytics: CDC from PostgreSQL to BigQuery
 
 > **CDC-based analytics pipeline on Google Cloud — from an operational PostgreSQL database to executive dashboards in Tableau and Metabase.**
 
